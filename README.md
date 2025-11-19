@@ -17,12 +17,10 @@ Here are some ideas to get you started:
 
 <h2 align="center">💫 About Me</h2>
 
-✨ Full Stack Developer (MERN)  
-🔥 Competitive Programmer | DSA (C, C++, Python)  
-🛠️ Passionate about building scalable web apps  
-🌱 Currently learning: **Advanced MERN, System Design**  
+✨ Full Stack Developer
+🔥 Competitive Programmer | DSA in C++ 
+🛠️ Passionate about building scalable web apps 
 💡 I love solving real-world problems with clean code  
-⚡ Fun fact: I debug faster than I understand requirements 😎  
 
 ---
 
@@ -49,11 +47,11 @@ Here are some ideas to get you started:
 
 ### 🛒 **WearWell**  
 A stylish e-commerce fashion app built using MERN with full cart, checkout & Razorpay integration.  
-🔗 *(Add GitHub Repo Link Here)*
+🔗 *(https://wearwell-frontend.onrender.com/)*
 
 ### 💬 **ChatOn**  
 Real-time chat application with socket.io, notifications & media support.  
-🔗 *(Add GitHub Repo Link Here)*
+🔗 *(https://chat-on-adgw.onrender.com/)*
 
 ### 🌐 **Portfolio**  
 My personal portfolio site.  
@@ -113,8 +111,8 @@ My personal portfolio site.
 ---
 
 ## 🧠 Quote  
-> *"Success = Consistency × Effort × Patience"*  
+ kisi ko kuchh nhi aata 
+ sbka waqt aata hai,
+ aur jiska waqt aata hai 
+ use sb aata hai....:)
 
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
